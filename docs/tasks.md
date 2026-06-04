@@ -10,7 +10,7 @@
 | 設計 | 完了 | 静的Webアプリ、端末内保存 |
 | 実装 | 完了 | 単一教材の主要利用フローを実装 |
 | QA | 完了 | 計算テストとブラウザ主要フローを確認 |
-| リリース準備 | 進行中 | ローカル起動可能。外部公開方針の承認が必要 |
+| リリース準備 | 進行中 | 公開用ページ・Git履歴作成済み。公開実行の承認待ち |
 
 ## 実装前の作業方針
 
@@ -45,7 +45,7 @@
 | P0 | テスト利用者5〜10人へヒアリング | PM・企画 | 継続利用理由と支払意向を記録 | `docs: record MVP user feedback` |
 | P1 | 静的ホスティングへ限定公開 | 開発・PM | CEO承認後、URLで利用可能 | `chore: prepare preview release` |
 | P1 | 利用状況の計測方針を決定 | PM・設計 | 個人情報を避けた成功指標の計測方法を決定 | `docs: define product analytics` |
-| P1 | Git初期化 | 開発 | 作業単位でコミットできる | `chore: initialize git repository` |
+| 完了 | Git初期化 | 開発 | `main` ブランチと初回コミットを作成 | `chore: initialize git repository` |
 | P2 | UI/UX・エラー状態を改善 | 開発・QA | 初回利用者が迷わず主要操作を完了できる | 画面または改善目的ごとに分割 |
 | P2 | セキュリティ・データ保護を確認 | QA・設計 | `qa.md` の該当項目が確認済みになる | `docs: record security review` |
 | P2 | リリース手順とロールバックを検証 | PM・開発・QA | `release.md` に沿って再現できる | `docs: finalize release runbook` |
@@ -54,7 +54,7 @@
 
 - 課金の有無
 - 外部公開の対象、時期、予算
-- Gitリポジトリの初期化と共有先
+- GitHub公開リポジトリの作成
 - 利用状況計測の導入可否
 
 ## 進捗更新テンプレート
